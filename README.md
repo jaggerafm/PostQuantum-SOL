@@ -4,9 +4,9 @@
   </a>
 </p>
 
-# Forklana
+# PQS
 
-**Forklana** is a fork of [Solana](https://github.com/solana-labs/solana) with a **minimum 0.02 SOL transaction fee** designed to eradicate transaction bundles (MEV bundles). By enforcing a higher base fee, Forklana makes sandwich attacks, frontrunning, and other MEV bundle strategies economically unviable, creating a fairer network for all users.
+**Post Quantum Sol** is a fork of [Solana](https://github.com/solana-labs/solana) with a **minimum 0.02 SOL transaction fee** designed to eradicate transaction bundles (MEV bundles). By enforcing a higher base fee, Forklana makes sandwich attacks, frontrunning, and other MEV bundle strategies economically unviable, creating a fairer network for all users.
 
 ## Key Differences from Solana
 
